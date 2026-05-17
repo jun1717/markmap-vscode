@@ -1,0 +1,13 @@
+{
+  "name": "markmap-vscode-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Workspace for creating mind maps with Markmap.",
+  "scripts": {
+    "build": "NO_UPDATE_NOTIFIER=1 markmap maps/getting-started.md --output dist/getting-started.html --no-open",
+    "preview": "NO_UPDATE_NOTIFIER=1 markmap maps/getting-started.md --watch --output dist/getting-started.html --no-open"
+  },
+  "devDependencies": {
+    "markmap-cli": "^0.18.12"
+  }
+}
